@@ -1,0 +1,11 @@
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 40px;
+  background-color: #f2f2f2;
+  min-height: 100vh;
+}
+
